@@ -6589,7 +6589,7 @@ Tests:
 Docs:
 - `changelog.md` and the JTCORES DE25 core build notes.
 Commit:
-- pending
+- `7e4098b` Declare input nets for Quartus Pro.
 
 ---
 
