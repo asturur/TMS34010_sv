@@ -6574,6 +6574,25 @@ Commit:
 
 ---
 
+### Task 0175: Declare input port net kinds for Quartus Pro
+
+Status: complete
+Dependencies:
+- Task 0174
+Acceptance Criteria:
+- The JTCORES source set declares input nets explicitly under `default_nettype none` (IEEE 1800, §23.2.2.3).
+- Quartus Pro 25.3.1 parses the TMS34010 source set in the DE25 NARC build without error 17440.
+- The RTL diff consists solely of explicit `wire` keywords on input ports.
+Tests:
+- `scripts/lint.sh`, `tb_status_reg`, and `tb_regfile` passed in Verilator.
+- Quartus Pro 25.3.1 compiled the DE25 NARC design. The DE25 timing gate reported −9.690 ns SDRAM read setup slack and −0.423 ns native HDMI setup slack.
+Docs:
+- `changelog.md` and the JTCORES DE25 core build notes.
+Commit:
+- pending
+
+---
+
 ## Task entry template (for future tasks)
 
 ```

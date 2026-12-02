@@ -5,6 +5,8 @@ Dates are ISO 8601. Each completed task should add at least one entry.
 
 ## Unreleased
 
+- Declare input nets explicitly in the JTCORES source set for Quartus Pro under `default_nettype none` (Task 0175). Verilator lint and the status-register and register-file tests passed. Quartus completed the DE25 NARC compilation.
+
 ## 2026-07-30
 
 ### Completed (Task 0174 — production-revision GPU sign-off)
